@@ -1,0 +1,19 @@
+{
+  "name": "Paradise Salon",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Paradise Salon. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "+13143429063",
+  "address": "1923 Washington Avenue, Saint Louis, MO, 63103",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63103",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#eab5a3",
+    "accent": "#8decc8"
+  },
+  "recommended_domain": "paradisesalon.us",
+  "template": "bold"
+}
